@@ -66,4 +66,3 @@ This document outlines the strategic importance of AI literacy in 2026, categori
 
 ---
 
-**Would you like me to add a section on how to begin learning these skills, or perhaps a section specifically for technical vs. non-technical roles?**
